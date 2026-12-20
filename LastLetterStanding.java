@@ -11,17 +11,7 @@ import java.io.File;
 import java.util.*;
 import java.util.List;
 
-/**
- * LAST LETTER STANDING - a Hangman-style word game (Java Swing).
- *
- * Optional assets (the game runs without them, using drawn placeholders):
- *   assets/logo.png, foods.png, films.png, science.png, objects.png
- *   assets/music.wav          (looping background music; otherwise a built-in tune plays)
- *   assets/fonts/*.ttf        (Kirang Haerang, Klee One, Poppins)
- *
- * Compile:  javac -encoding UTF-8 LastLetterStanding.java
- * Run:      java LastLetterStanding
- */
+
 public class LastLetterStanding extends JFrame {
 
     // ------------------------------------------------------------------ data
