@@ -1,4 +1,5 @@
 # LastLetterStanding
+LUNA, Johanna Nicole R. | DIT 2-1
 Final output for INTE 202. :))
 
 Adapting the concept of Hangman, it is a type of game in Java (with UI), where the player can choose a category first: FOODS, FILMS, SCIENCE, EVERYDAY OBJECTS.
